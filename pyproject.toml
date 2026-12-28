@@ -1,0 +1,19 @@
+[project]
+name = "curlyoungoptic"
+version = "2.0.0"
+description = "光纤通信系统仿真课程"
+requires-python = "==3.10.22"
+dependencies = [
+    "matplotlib==3.10.9",
+    "numpy==1.26.4",
+    "scipy==1.15.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==8.4.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
